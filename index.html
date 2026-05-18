@@ -14,7 +14,7 @@
     <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -147,7 +147,7 @@
                 <div class="row g-4">
                     <div class="col-md-4">
                         <div class="card h-100 p-0 border-0 shadow-sm rounded-4 overflow-hidden hover-card hover-lift shadow-hover transition-base d-flex flex-column">
-                            <img src="assets/images/service-1.png" class="card-img-top" style="height: 220px; object-fit: cover;" alt="New Construction">
+                            <img src="assets/images/service-1.png" class="card-img-top" style="height: 220px; object-fit: contain; background-color: #f8f9fa;" alt="New Construction">
                             <div class="card-body p-4 text-center d-flex flex-column">
                                 <h3 class="h4 fw-bold">New Construction</h3>
                                 <p class="text-muted small flex-grow-1">Turn-key solutions for residential and commercial pickleball courts.</p>
@@ -157,7 +157,7 @@
                     </div>
                     <div class="col-md-4">
                         <div class="card h-100 p-0 border-0 shadow-sm rounded-4 overflow-hidden hover-card hover-lift shadow-hover transition-base d-flex flex-column">
-                            <img src="assets/images/service-2.png" class="card-img-top" style="height: 220px; object-fit: cover;" alt="Resurfacing">
+                            <img src="assets/images/service-2.png" class="card-img-top" style="height: 220px; object-fit: contain; background-color: #f8f9fa;" alt="Resurfacing">
                             <div class="card-body p-4 text-center d-flex flex-column">
                                 <h3 class="h4 fw-bold">Resurfacing</h3>
                                 <p class="text-muted small flex-grow-1">High-quality acrylic coatings and precision court marking.</p>
@@ -167,7 +167,7 @@
                     </div>
                     <div class="col-md-4">
                         <div class="card h-100 p-0 border-0 shadow-sm rounded-4 overflow-hidden hover-card hover-lift shadow-hover transition-base d-flex flex-column">
-                            <img src="assets/images/lighting.png" class="card-img-top" style="height: 220px; object-fit: cover;" alt="Lighting & Fencing">
+                            <img src="assets/images/lighting.png" class="card-img-top" style="height: 220px; object-fit: contain; background-color: #f8f9fa;" alt="Lighting & Fencing">
                             <div class="card-body p-4 text-center d-flex flex-column">
                                 <h3 class="h4 fw-bold">Lighting & Fencing</h3>
                                 <p class="text-muted small flex-grow-1">Modern LED systems and professional-grade fencing solutions.</p>
@@ -270,18 +270,7 @@
             </div>
         </section>
 
-        <!-- Newsletter (Content Section 5) -->
-        <section class="cta-section py-5 my-5">
-            <div class="container text-center">
-                <div class="p-5 rounded-5 bg-primary text-dark shadow-lg">
-                    <h2 class="fw-bold mb-4">Ready to Start Your Project?</h2>
-                    <p class="lead mb-4 opacity-75">Contact our experts today and get a detailed proposal for your court construction.</p>
-                    <div class="d-flex justify-content-center">
-                        <a href="contact.html" class="btn btn-secondary btn-lg px-5">Get Started Now</a>
-                    </div>
-                </div>
-            </div>
-        </section>
+
 
         <!-- Blog Preview (Content Section 6) -->
         <section class="blog-preview bg-light py-5">
@@ -419,9 +408,9 @@
         </section>
 
         <!-- Before/After Showcase (New Section 2) -->
-        <section class="before-after bg-primary py-5">
+        <section class="before-after bg-light py-5">
             <div class="container">
-                <div class="row align-items-center g-5 text-dark">
+                <div class="row align-items-center g-5">
                     <div class="col-lg-5">
                         <h2 class="display-5 fw-bold mb-4">Witness the Transformation</h2>
                         <p class="lead mb-4">See how we turn cracked, faded asphalt into professional-grade sports facilities. Our Resurfacing process is meticulous and proven.</p>
@@ -461,12 +450,12 @@
         <!-- FAQ Section (New Section 3) -->
         <section class="faq-section py-5">
             <div class="container">
-                <div class="section-title text-center mb-5">
-                    <h2 class="display-5 fw-bold">Common Questions</h2>
-                    <p class="text-muted">Everything you need to know about court construction.</p>
-                </div>
-                <div class="row justify-content-center">
+                <div class="row">
                     <div class="col-lg-8">
+                        <div class="section-title mb-5">
+                            <h2 class="display-5 fw-bold">Common Questions</h2>
+                            <p class="text-muted">Everything you need to know about court construction.</p>
+                        </div>
                         <div class="accordion" id="mainFaq">
                             <div class="accordion-item border-0 mb-3 shadow-sm rounded-4 overflow-hidden">
                                 <h2 class="accordion-header">
@@ -513,7 +502,7 @@
         <!-- Why Choose Us (New Section 5) -->
         <section class="py-5 bg-white">
             <div class="container">
-                <div class="section-title text-center mb-5">
+                <div class="section-title text-center mx-auto mb-5">
                     <span class="text-primary fw-bold text-uppercase">The PicklePro Advantage</span>
                     <h2 class="display-5 fw-bold">Why Industry Leaders Choose Us</h2>
                 </div>
@@ -543,11 +532,16 @@
             </div>
         </section>
 
-
-
-
-
-
+        <!-- Call to Action -->
+        <section class="py-5 bg-light text-center">
+            <div class="container py-4">
+                <h2 class="display-5 fw-bold mb-4">Ready to Start Your Project?</h2>
+                <p class="lead mb-4 opacity-75 mx-auto" style="max-width: 600px;">Contact our experts today and get a detailed proposal for your court construction.</p>
+                <div class="d-flex justify-content-center">
+                    <a href="contact.html" class="btn btn-secondary btn-lg px-5">Get Started Now</a>
+                </div>
+            </div>
+        </section>
     </main>
 
     <!-- Footer -->

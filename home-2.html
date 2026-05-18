@@ -14,7 +14,7 @@
     <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
     <style>
@@ -62,7 +62,7 @@
         }
         .partner-card {
             transition: all 0.3s ease;
-            opacity: 0.5;
+            opacity: 1;
             cursor: pointer;
         }
         .partner-card:hover {
@@ -274,32 +274,32 @@
         </section>
 
         <!-- The 48-Hour Transformation (Unique to Resurfacing) -->
-        <section class="steps-2 py-5 bg-secondary text-white">
+        <section class="steps-2 py-5 bg-light">
             <div class="container">
                 <div class="text-center mb-5">
                     <h2 class="display-5 fw-bold">The 48-Hour Transformation</h2>
-                    <p class="text-white">Our streamlined Resurfacing process gets you back to play faster.</p>
+                    <p class="text-muted">Our streamlined Resurfacing process gets you back to play faster.</p>
                 </div>
                 <div class="row g-4">
                     <div class="col-md-4">
-                        <div class="p-4 h-100 bg-white bg-opacity-10 rounded-4 text-center">
+                        <div class="p-4 h-100 bg-white shadow-sm rounded-4 text-center hover-card transition-base hover-lift shadow-hover">
                             <div class="display-4 fw-bold text-primary mb-3">01</div>
                             <h5>Day 1: Prep</h5>
-                            <p class="small text-white">Deep pressure wash, crack injection, and moisture barrier application.</p>
+                            <p class="small text-muted mb-0">Deep pressure wash, crack injection, and moisture barrier application.</p>
                         </div>
                     </div>
                     <div class="col-md-4">
-                        <div class="p-4 h-100 bg-white bg-opacity-10 rounded-4 text-center">
+                        <div class="p-4 h-100 bg-white shadow-sm rounded-4 text-center hover-card transition-base hover-lift shadow-hover">
                             <div class="display-4 fw-bold text-primary mb-3">02</div>
                             <h5>Day 2: Coat</h5>
-                            <p class="small text-white">Two-layer acrylic application with silica-sand texture for perfect grip.</p>
+                            <p class="small text-muted mb-0">Two-layer acrylic application with silica-sand texture for perfect grip.</p>
                         </div>
                     </div>
                     <div class="col-md-4">
-                        <div class="p-4 h-100 bg-white bg-opacity-10 rounded-4 text-center">
+                        <div class="p-4 h-100 bg-white shadow-sm rounded-4 text-center hover-card transition-base hover-lift shadow-hover">
                             <div class="display-4 fw-bold text-primary mb-3">03</div>
                             <h5>Day 3: Play</h5>
-                            <p class="small text-white">Final line marking and net setup. Your court is ready for action!</p>
+                            <p class="small text-muted mb-0">Final line marking and net setup. Your court is ready for action!</p>
                         </div>
                     </div>
                 </div>
@@ -348,39 +348,59 @@
         </section>
 
         <!-- Partner Section (Section 6) -->
-        <section class="partners py-5">
+        <section class="partners py-5 bg-white">
             <div class="container text-center">
-                <h6 class="text-uppercase text-muted mb-4">Trusted by Leading Organizations</h6>
-                <div class="row g-4 align-items-center">
-                    <div class="col-4 col-md-2">
-                        <div class="card p-0 border-0 shadow-sm rounded-4 overflow-hidden hover-card bg-white h-100 d-flex align-items-center justify-content-center">
-                            <img src="assets/images/partner-1.png" class="w-100 h-100 object-fit-cover opacity-75 hover-opacity-100 transition-all" alt="Partner 1">
+                <div class="mb-5 mx-auto" style="max-width: 700px;">
+                    <span class="badge bg-primary-subtle text-primary fw-bold text-uppercase mb-2">Our Network</span>
+                    <h2 class="display-5 fw-bold mb-3 text-dark">Trusted by Leading Organizations</h2>
+                    <p class="text-dark">From prestigious country clubs and public parks to national pickleball tournaments, our premium court surfaces are the top choice for facilities that demand excellence, safety, and durability.</p>
+                </div>
+                
+                <div class="row g-4 align-items-center justify-content-center mb-5">
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <div class="card p-0 border-0 shadow-sm rounded-4 overflow-hidden bg-light h-100 partner-card">
+                            <img src="assets/images/partner-1.png" class="w-100 h-100 object-fit-cover" style="min-height: 120px;" alt="City Parks Department">
                         </div>
                     </div>
-                    <div class="col-4 col-md-2">
-                        <div class="card p-0 border-0 shadow-sm rounded-4 overflow-hidden hover-card bg-white h-100 d-flex align-items-center justify-content-center">
-                            <img src="assets/images/partner-2.png" class="w-100 h-100 object-fit-cover opacity-75 hover-opacity-100 transition-all" alt="Partner 2">
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <div class="card p-0 border-0 shadow-sm rounded-4 overflow-hidden bg-light h-100 partner-card">
+                            <img src="assets/images/partner-2.png" class="w-100 h-100 object-fit-cover" style="min-height: 120px;" alt="National Pickleball Association">
                         </div>
                     </div>
-                    <div class="col-4 col-md-2">
-                        <div class="card p-0 border-0 shadow-sm rounded-4 overflow-hidden hover-card bg-white h-100 d-flex align-items-center justify-content-center">
-                            <img src="assets/images/partner-3.png" class="w-100 h-100 object-fit-cover opacity-75 hover-opacity-100 transition-all" alt="Partner 3">
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <div class="card p-0 border-0 shadow-sm rounded-4 overflow-hidden bg-light h-100 partner-card">
+                            <img src="assets/images/partner-3.png" class="w-100 h-100 object-fit-cover" style="min-height: 120px;" alt="Riverside Country Club">
                         </div>
                     </div>
-                    <div class="col-4 col-md-2">
-                        <div class="card p-0 border-0 shadow-sm rounded-4 overflow-hidden hover-card bg-white h-100 d-flex align-items-center justify-content-center">
-                            <img src="assets/images/partner-4.png" class="w-100 h-100 object-fit-cover opacity-75 hover-opacity-100 transition-all" alt="Partner 4">
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <div class="card p-0 border-0 shadow-sm rounded-4 overflow-hidden bg-light h-100 partner-card">
+                            <img src="assets/images/partner-4.png" class="w-100 h-100 object-fit-cover" style="min-height: 120px;" alt="Elite Sports Complex">
                         </div>
                     </div>
-                    <div class="col-4 col-md-2">
-                        <div class="card p-0 border-0 shadow-sm rounded-4 overflow-hidden hover-card bg-white h-100 d-flex align-items-center justify-content-center">
-                            <img src="assets/images/partner-5.png" class="w-100 h-100 object-fit-cover opacity-75 hover-opacity-100 transition-all" alt="Partner 5">
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <div class="card p-0 border-0 shadow-sm rounded-4 overflow-hidden bg-light h-100 partner-card">
+                            <img src="assets/images/partner-5.png" class="w-100 h-100 object-fit-cover" style="min-height: 120px;" alt="Community Rec Centers">
                         </div>
                     </div>
-                    <div class="col-4 col-md-2">
-                        <div class="card p-0 border-0 shadow-sm rounded-4 overflow-hidden hover-card bg-white h-100 d-flex align-items-center justify-content-center">
-                            <img src="assets/images/partner-6.png" class="w-100 h-100 object-fit-cover opacity-75 hover-opacity-100 transition-all" alt="Partner 6">
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <div class="card p-0 border-0 shadow-sm rounded-4 overflow-hidden bg-light h-100 partner-card">
+                            <img src="assets/images/partner-6.png" class="w-100 h-100 object-fit-cover" style="min-height: 120px;" alt="Pro Circuit Tours">
                         </div>
+                    </div>
+                </div>
+
+                <div class="row text-center bg-light p-4 rounded-4 shadow-sm mx-auto" style="max-width: 800px;">
+                    <div class="col-md-4 mb-3 mb-md-0 border-end border-2 border-white">
+                        <h3 class="fw-bold text-primary mb-1">150+</h3>
+                        <p class="small text-dark fw-bold mb-0 text-uppercase">Clubs & Resorts</p>
+                    </div>
+                    <div class="col-md-4 mb-3 mb-md-0 border-end border-2 border-white">
+                        <h3 class="fw-bold text-primary mb-1">50+</h3>
+                        <p class="small text-dark fw-bold mb-0 text-uppercase">City Parks</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h3 class="fw-bold text-primary mb-1">10+</h3>
+                        <p class="small text-dark fw-bold mb-0 text-uppercase">Pro Tournaments</p>
                     </div>
                 </div>
             </div>
@@ -393,10 +413,10 @@
                     <div class="col-lg-6 d-flex align-self-stretch">
                         <img src="assets/images/service-1.png" class="img-fluid rounded-4 shadow-lg w-100" style="object-fit: cover; min-height: 400px;" alt="Community">
                     </div>
-                    <div class="col-lg-6">
+                    <div class="col-lg-6 text-center">
                         <h2 class="display-5 fw-bold mb-4">Built for the Community</h2>
-                        <p class="text-muted mb-4">From backyard matches to local park tournaments, our courts are where memories are made. We design with the player in mind, ensuring every surface provides the perfect "pop" and reliable grip for all skill levels.</p>
-                        <div class="row g-4">
+                        <p class="text-muted mb-4 mx-auto">From backyard matches to local park tournaments, our courts are where memories are made. We design with the player in mind, ensuring every surface provides the perfect "pop" and reliable grip for all skill levels.</p>
+                        <div class="row g-4 text-start">
                             <div class="col-sm-6">
                                 <div class="p-3 border rounded-4 bg-light h-100 community-card">
                                     <h6 class="fw-bold mb-2"><i class="bi bi-people-fill text-primary me-2"></i> All Ages Welcome</h6>
@@ -416,10 +436,10 @@
         </section>
 
         <!-- Premium Quote CTA -->
-        <section class="quote-section py-5 text-white text-center position-relative overflow-hidden" style="background: linear-gradient(rgba(1, 33, 67, 0.9), rgba(1, 33, 67, 0.9)), url('assets/images/construction-bg.jpg') center/cover fixed;">
+        <section class="quote-section py-5 text-white text-center position-relative overflow-hidden" style="background: linear-gradient(rgba(1, 33, 67, 0.95), rgba(1, 33, 67, 0.95)), url('assets/images/construction-bg.jpg') center/cover fixed;">
             <div class="container py-5 position-relative z-1">
-                <h2 class="display-4 fw-bold mb-3">Start Your Restoration Journey</h2>
-                <p class="lead mb-5 opacity-75 mx-auto" style="max-width: 700px;">Experience the PicklePro difference. Enter your email below to receive a customized restoration estimate for your court.</p>
+                <h2 class="display-4 fw-bold mb-3 text-center text-white" style="color: #ffffff !important;">Start Your Restoration Journey</h2>
+                <p class="lead mb-5 mx-auto text-center text-white" style="max-width: 700px; color: #ffffff !important;">Experience the PicklePro difference. Enter your email below to receive a customized restoration estimate for your court.</p>
                 
                 <div class="quote-form-container mx-auto">
                     <form class="d-flex flex-column flex-md-row gap-0 shadow-lg rounded-pill overflow-hidden bg-white p-2">
