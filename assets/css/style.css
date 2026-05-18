@@ -59,18 +59,50 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6 {
-    font-weight: 500;
     color: var(--text-main);
     line-height: 1.2;
     margin-bottom: 1rem;
 }
 
-/* Typography Helpers */
-.display-3 { font-weight: 500; letter-spacing: -2px; }
-.display-5 { font-weight: 500; letter-spacing: -1px; }
+h1, .h1, h1.fw-bold, .h1.fw-bold, h1.fw-bolder, .h1.fw-bolder {
+    font-weight: 700 !important;
+}
 
-/* Enforce max font-weight for Bootstrap utilities to improve hierarchy */
-.fw-bold, .fw-bolder {
+h2, .h2, h2.fw-bold, .h2.fw-bold, h2.fw-bolder, .h2.fw-bolder {
+    font-weight: 600 !important;
+}
+
+h3, .h3, h3.fw-bold, .h3.fw-bold, h3.fw-bolder, .h3.fw-bolder {
+    font-weight: 300 !important;
+}
+
+/* Bold elements nested inside custom headings */
+h1 .fw-bold, h1 .fw-bolder, h1 strong, h1 b,
+.h1 .fw-bold, .h1 .fw-bolder, .h1 strong, .h1 b {
+    font-weight: 700 !important;
+}
+
+h2 .fw-bold, h2 .fw-bolder, h2 strong, h2 b,
+.h2 .fw-bold, .h2 .fw-bolder, .h2 strong, .h2 b {
+    font-weight: 600 !important;
+}
+
+h3 .fw-bold, h3 .fw-bolder, h3 strong, h3 b,
+.h3 .fw-bold, .h3 .fw-bolder, .h3 strong, .h3 b {
+    font-weight: 600 !important;
+}
+
+h4, .h4, h5, .h5, h6, .h6 {
+    font-weight: 500;
+}
+
+/* Typography Helpers */
+.display-3 { letter-spacing: -2px; }
+.display-5 { letter-spacing: -1px; }
+
+/* Enforce max font-weight for Bootstrap utilities to improve hierarchy (excluding custom-weighted headings) */
+.fw-bold:not(h1):not(h2):not(h3):not(.h1):not(.h2):not(.h3),
+.fw-bolder:not(h1):not(h2):not(h3):not(.h1):not(.h2):not(.h3) {
     font-weight: 500 !important;
 }
 
@@ -290,7 +322,10 @@ section {
 /* Page Specific Heros */
 .services-hero { background-image: linear-gradient(rgba(26, 42, 108, 0.7), rgba(26, 42, 108, 0.85)), url('../images/services-hero.png'); }
 .pricing-hero { background-image: linear-gradient(rgba(26, 42, 108, 0.7), rgba(26, 42, 108, 0.85)), url('../images/pricing-hero.png'); }
-.blog-hero { background-image: linear-gradient(rgba(26, 42, 108, 0.7), rgba(26, 42, 108, 0.85)), url('../images/blog-hero.png'); }
+.blog-hero { 
+    background-image: linear-gradient(rgba(26, 42, 108, 0.7), rgba(26, 42, 108, 0.85)), url('../images/blog-hero.png'); 
+    background-position: center top;
+}
 .contact-hero { background-image: linear-gradient(rgba(26, 42, 108, 0.7), rgba(26, 42, 108, 0.85)), url('../images/contact-hero.png'); }
 .about-hero { background-image: linear-gradient(rgba(26, 42, 108, 0.7), rgba(26, 42, 108, 0.85)), url('../images/hero-bg.png'); }
 
@@ -384,15 +419,28 @@ footer {
     border-top: 2px solid var(--primary-color);
 }
 
-footer a {
+footer a:not(.btn) {
     color: rgba(255,255,255,0.85);
     text-decoration: none;
     transition: var(--transition);
 }
 
-footer a:hover {
+footer a:not(.btn):hover {
     color: var(--primary-color);
     padding-left: 5px;
+}
+
+/* Premium Footer Social Media Buttons Hover State */
+footer .d-flex.gap-3 a.btn-outline-light {
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+
+footer .d-flex.gap-3 a.btn-outline-light:hover {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    color: #121b2d !important; /* Premium high contrast dark text */
+    transform: translateY(-4px) scale(1.1) !important;
+    box-shadow: 0 6px 15px rgba(133, 187, 47, 0.4) !important;
 }
 
 /* Offcanvas Mobile Menu - Premium Solid Sidebar */
@@ -561,15 +609,62 @@ footer a:hover {
     opacity: 0.9;
 }
 
-/* Ensure footer inputs are always high contrast */
-footer .form-control {
-    background-color: rgba(255, 255, 255, 0.1) !important;
-    border: 1px solid rgba(255, 255, 255, 0.2) !important;
-    color: #ffffff !important;
+/* Ensure footer inputs are always high contrast & perfectly aligned */
+footer .input-group {
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    width: 100%;
 }
 
-footer .form-control::placeholder {
+footer .input-group .form-control {
+    background-color: transparent !important;
+    border: none !important;
+    color: #ffffff !important;
+    padding: 12px 16px !important;
+    border-radius: 0 !important;
+    height: 100% !important;
+    flex-grow: 1;
+}
+
+footer .input-group .form-control::placeholder {
     color: rgba(255, 255, 255, 0.7) !important;
+}
+
+footer .input-group .btn {
+    border-radius: 0 !important;
+    margin: 0 !important;
+    height: 100% !important;
+    padding: 12px 24px !important;
+    border: none !important;
+    white-space: nowrap !important;
+}
+
+/* Tab, Mobile & 1024px View Responsiveness */
+@media (max-width: 1199px) {
+    footer .input-group {
+        flex-direction: column !important;
+        background-color: transparent !important;
+        border: none !important;
+        gap: 10px !important;
+        overflow: visible !important;
+    }
+    
+    footer .input-group .form-control {
+        background-color: rgba(255, 255, 255, 0.1) !important;
+        border: 1px solid rgba(255, 255, 255, 0.2) !important;
+        border-radius: var(--radius-md) !important;
+        width: 100% !important;
+        padding: 14px 20px !important;
+    }
+    
+    footer .input-group .btn {
+        border-radius: var(--radius-md) !important;
+        width: 100% !important;
+        padding: 14px 20px !important;
+    }
 }
 
 .mobile-control-btn {
@@ -801,4 +896,41 @@ footer .form-control::placeholder {
 
 [data-bs-theme="dark"] .partners h6.text-muted {
     color: var(--primary-color) !important; /* Use primary color for header in dark mode for pop */
+}
+
+/* ============================================
+   BACK TO TOP BUTTON STYLING
+   ============================================ */
+#back-to-top {
+    position: fixed !important;
+    bottom: 30px !important;
+    right: 30px !important;
+    width: 50px !important;
+    height: 50px !important;
+    border-radius: 50% !important;
+    padding: 0 !important;
+    z-index: 1050 !important;
+    display: none; /* Controlled by JS scroll listener */
+    align-items: center !important;
+    justify-content: center !important;
+    box-shadow: var(--shadow-md) !important;
+    transition: var(--transition) !important;
+}
+
+#back-to-top:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: var(--shadow-lg) !important;
+}
+
+#back-to-top i {
+    font-size: 1.25rem !important;
+    line-height: 1 !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+[dir="rtl"] #back-to-top {
+    right: auto !important;
+    left: 30px !important;
 }
